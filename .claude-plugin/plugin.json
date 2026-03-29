@@ -1,0 +1,9 @@
+{
+  "name": "reddit-monitor",
+  "version": "0.1.0",
+  "description": "Searches Reddit for recent posts matching keywords and returns full post content with top comments, for use in community monitoring and engagement workflows.",
+  "author": {
+    "name": "Todd Gardner"
+  },
+  "keywords": ["reddit", "monitoring", "community", "search"]
+}
